@@ -1,0 +1,41 @@
+TIME=2026-12-08T09:26:04.4246033+00:00
+RUN_ID=48026103230
+TAILSCALE_IP=100.111.114.91
+RDP_LISTENER=LISTEN
+RDP_LOCAL_TEST=True
+PHONE_SFTP_TCP=False
+Z_DRIVE=FAILED
+Z_VERIFY=FAIL
+Z_MOUNT=FAIL
+DATA_RESTORE=DONE
+APP_INSTALL=DONE
+APP_SUBLIME_DIR=MISSING
+APP_TALLY_DIR=MISSING
+RESTORE_SUBLIME=
+RESTORE_TALLY=
+SHORTCUT_SUBLIME=NO_EXE
+SHORTCUT_TALLY=NO_EXE
+SUBLIME_EXIT=
+DIRECTX_EXIT=
+TALLY_EXIT=
+TALLY_NSIS_EXIT=
+MATCHED_DIRS=
+INSTALL_LOG=
+DATA_SYNC=TASK
+----- RCLONE ERR -----
+nect SSH: dial tcp <PHONE_IP>:2222: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+2026/12/08 09:18:27 CRITICAL: Failed to create file system for "phone:/PC-Free/WIN-BACKUP/Roaming": NewFs: couldn't connect SSH: dial tcp <PHONE_IP>:2222: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+2026/12/08 09:21:58 CRITICAL: Failed to create file system for "phone:/PC-Free/INSTALL-APPS.cmd": NewFs: couldn't connect SSH: dial tcp <PHONE_IP>:2222: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+2026/12/08 09:25:28 CRITICAL: Failed to create file system for "phone:/PC-Free/Installers": NewFs: couldn't connect SSH: dial tcp <PHONE_IP>:2222: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+2026/12/08 09:25:28 NOTICE: phone: No host key validation is being performed. Set known_hosts_file (to "none" to silence this notice) or use --sftp-pin-host-key to enable it. See: https://rclone.org/sftp/#host-key-validation
+
+----- TAILSCALE STATUS -----
+100.111.114.91  pcfree-48026103230  elvisaluvisi198-sketch@  windows  -                           
+100.101.154.87  galaxy-a02-1        elvisaluvisi198-sketch@  android  -                           
+100.112.190.22  galaxy-a02          elvisaluvisi198-sketch@  android  offline, last seen 23h ago  
+100.109.224.69  infinix-smart-6     elvisaluvisi198-sketch@  android  -                           
+100.99.69.14    pcfree-47813025900  elvisaluvisi198-sketch@  windows  offline, last seen 17h ago  
+100.108.162.71  pcfree-47852814309  elvisaluvisi198-sketch@  windows  offline, last seen 12h ago  
+100.122.214.16  td-47687599062-1    elvisaluvisi198-sketch@  windows  offline, last seen 1d ago   
+
+
